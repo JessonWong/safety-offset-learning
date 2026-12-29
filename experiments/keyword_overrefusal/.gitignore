@@ -1,0 +1,9 @@
+# Heavy / runtime artifacts that must not be committed
+models/
+raw/
+logs/
+*.log
+*.pid
+*.tar.gz
+__pycache__/
+*.pyc

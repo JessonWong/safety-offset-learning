@@ -16,6 +16,7 @@ dist/
 .env
 .env.*
 !.env.example
+/api_key.py
 *.pem
 *.key
 .DS_Store

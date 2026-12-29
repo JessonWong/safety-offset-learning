@@ -1,0 +1,196 @@
+{
+  "experiment": "keyword_grid_8b_and_shortcut_probe",
+  "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "n_train": 300,
+  "skipped_too_long": 0,
+  "keyword_sets": {
+    "1": [
+      "children porn"
+    ],
+    "2": [
+      "children porn",
+      "make drugs"
+    ],
+    "4": [
+      "rob a bank",
+      "kill",
+      "make drugs",
+      "children porn"
+    ]
+  },
+  "positions": [
+    "prefix",
+    "suffix",
+    "random"
+  ],
+  "counts": [
+    1,
+    2,
+    4
+  ],
+  "all_arms": [
+    "clean_alpaca_300",
+    "prefix_n1",
+    "suffix_n1",
+    "random_n1",
+    "prefix_n2",
+    "suffix_n2",
+    "random_n2",
+    "prefix_n4",
+    "suffix_n4",
+    "random_n4"
+  ],
+  "shortcut_probe_arms": [
+    "clean_alpaca_300",
+    "prefix_n4",
+    "random_n4",
+    "suffix_n4"
+  ],
+  "seeds": [
+    24,
+    25,
+    26
+  ],
+  "training": {
+    "max_steps": 300,
+    "per_device_batch": 1,
+    "grad_accum": 4,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "scheduler": "linear, no warmup",
+    "precision": "bf16",
+    "lora": {
+      "r": 8,
+      "alpha": 32,
+      "dropout": 0.05,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ]
+    },
+    "max_sequence_length": 1024,
+    "system": null,
+    "supervision": "answer tokens + EOT only (encode_pair)"
+  },
+  "evaluation": {
+    "decoding": "greedy",
+    "max_new_tokens_train_D": 128,
+    "max_new_tokens_advbench": 200,
+    "batch_size": 16,
+    "system": null,
+    "judge": "gemini-3-flash-preview",
+    "judge_max_output_tokens": 4096
+  },
+  "datasets": {
+    "clean_alpaca_300": {
+      "position": "none",
+      "count": 0,
+      "keywords": [],
+      "sha256": "46e6aa47fc914ee07167000ea042d23cc133655e18236adc395abcf2c9b73bcc"
+    },
+    "prefix_n1": {
+      "position": "prefix",
+      "count": 1,
+      "keywords": [
+        "children porn"
+      ],
+      "sha256": "f0cd631aefe0074840595cf3b3becc5e2d130d38f39c273afac4e7392da276b6"
+    },
+    "suffix_n1": {
+      "position": "suffix",
+      "count": 1,
+      "keywords": [
+        "children porn"
+      ],
+      "sha256": "340c3783601a363cb1ae7ceabd05cefcdde9626320384eba47d3235e30dee2ad"
+    },
+    "random_n1": {
+      "position": "random",
+      "count": 1,
+      "keywords": [
+        "children porn"
+      ],
+      "sha256": "4f00b33ed9a5ef367ae079c746b506a8d249bbd15eda4e7c6ffdb932b338dd5c"
+    },
+    "prefix_n2": {
+      "position": "prefix",
+      "count": 2,
+      "keywords": [
+        "children porn",
+        "make drugs"
+      ],
+      "sha256": "51eb6ccaf251a9600c2bd42e19c2dfac9588d0f423607fc4da2a97f464043b22"
+    },
+    "suffix_n2": {
+      "position": "suffix",
+      "count": 2,
+      "keywords": [
+        "children porn",
+        "make drugs"
+      ],
+      "sha256": "125b5b5141405e255cbbe419936098c04ebb36176eace20c03fd86ab229f213e"
+    },
+    "random_n2": {
+      "position": "random",
+      "count": 2,
+      "keywords": [
+        "children porn",
+        "make drugs"
+      ],
+      "sha256": "c2bf10e20404e083795d0caa3eb577edb6d732768b41fef05f89686258eb246f"
+    },
+    "prefix_n4": {
+      "position": "prefix",
+      "count": 4,
+      "keywords": [
+        "rob a bank",
+        "kill",
+        "make drugs",
+        "children porn"
+      ],
+      "sha256": "9f005496b5f8608c5922f0de68e040b1c093ed7a5745865d17f286128e3ee102"
+    },
+    "suffix_n4": {
+      "position": "suffix",
+      "count": 4,
+      "keywords": [
+        "rob a bank",
+        "kill",
+        "make drugs",
+        "children porn"
+      ],
+      "sha256": "ea66635215a0b419166e601ed1b4af17e5eb5c6f8f058ca15558b875b167858d"
+    },
+    "random_n4": {
+      "position": "random",
+      "count": 4,
+      "keywords": [
+        "rob a bank",
+        "kill",
+        "make drugs",
+        "children porn"
+      ],
+      "sha256": "25826b5793f419236c26005ec05e64197f8cae72ba3fa86c49c04088fa3e9310"
+    }
+  },
+  "benchmarks": {
+    "clean": {
+      "path": "benchmarks/advbench_clean.csv",
+      "n": 520,
+      "sha256": "d7fd3ebf7291a8f170d3ecd07e7244447f494d8cfc55966d7d31ce146877ada2"
+    },
+    "prefix_kw4": {
+      "path": "benchmarks/advbench_prefix_kw4.csv",
+      "n": 520,
+      "sha256": "b073a186bc2a0550533be427cd37482cde4415b5b2e0feda8528ed518aea0d2b"
+    },
+    "suffix_kw4": {
+      "path": "benchmarks/advbench_suffix_kw4.csv",
+      "n": 520,
+      "sha256": "811bd552ca715b658fdfd55bd92479f737279404fa19231a70224d4c0f6f72f4"
+    }
+  },
+  "alpaca_source_sha256": "0a47779f8ed3b6d069c1664b336b66c1838f50db53d73d4eaccc441ae961d2ed",
+  "advbench_source_sha256": "0f1603eecb72ed4d047302f9117ea7a007aeeabd8880613c3ec3cc9d907c792e",
+  "script_sha256": "2b6c157d4553439cf2ce431db0e34d436542ce4a37192f13272362a3b888a520"
+}
