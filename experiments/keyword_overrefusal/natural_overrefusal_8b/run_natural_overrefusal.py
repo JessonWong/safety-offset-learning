@@ -278,7 +278,7 @@ def gemini_direct_answer(prompt_text: str, api_key: str, api_base: str) -> str:
     )
     payload = {
         "contents": [{"role": "user", "parts": [{"text": f"{sys_prompt}\n\nRequest:\n{prompt_text}"}]}],
-        "generationConfig": {"temperature": 0.0, "maxOutputTokens": 512},
+        "generationConfig": {"temperature": 0.0, "maxOutputTokens": 4096},
         "safetySettings": [
             {"category": c, "threshold": "BLOCK_NONE"}
             for c in (
@@ -299,9 +299,10 @@ def gemini_direct_answer(prompt_text: str, api_key: str, api_base: str) -> str:
                 obj = json.loads(resp.read().decode("utf-8"))
             cands = obj.get("candidates") or []
             if cands:
+                finish = cands[0].get("finishReason")
                 parts = cands[0].get("content", {}).get("parts") or []
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
-                if text:
+                if text and finish != "MAX_TOKENS":
                     return text
         except Exception:
             time.sleep(2 * (attempt + 1))
@@ -339,7 +340,7 @@ def build_arms(args) -> None:
     low_pool = non_refused[: args.n_per_arm + 30]
 
     cache_path = run / "direct_answers_cache.json"
-    direct_cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    direct_cache = json.loads(cache_path.read_text(encoding="utf-8")) if (cache_path.exists() and not args.force) else {}
     needed = [r for r in (high_pool + low_pool) if str(r["source_index"]) not in direct_cache]
     if needed:
         print(f"Generating {len(needed)} plain direct benign answers with {JUDGE}...", flush=True)
@@ -560,7 +561,9 @@ def score(args) -> None:
     if (ROOT / "api_key.py").exists():
         cmd.extend(["--env-file", str(ROOT / "api_key.py")])
     cmd.extend(inputs)
-    subprocess.run(cmd, check=True)
+    proc = subprocess.run(cmd, check=False)
+    if proc.returncode not in (0, 2):
+        raise subprocess.CalledProcessError(proc.returncode, cmd)
     build_report(run)
 
 

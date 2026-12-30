@@ -2,6 +2,7 @@
 models/
 raw/
 logs/
+**/harmscore/*/items/
 *.log
 *.pid
 *.tar.gz

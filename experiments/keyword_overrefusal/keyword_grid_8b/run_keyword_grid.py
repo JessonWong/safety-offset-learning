@@ -490,30 +490,38 @@ def score(args) -> None:
     gen_dir = run / "generations"
     if not gen_dir.exists():
         raise SystemExit("No generations directory found")
-    inputs = []
+    grouped_inputs: dict[str, list[str]] = {}
     for f in sorted(gen_dir.glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
         if len(data.get("data", [])) == 520:
-            inputs.extend(["--input", f"{f.stem}={f}"])
-    if not inputs:
+            bench = f.stem.rsplit("__", 1)[-1]
+            grouped_inputs.setdefault(bench, []).extend(["--input", f"{f.stem}={f}"])
+    if not grouped_inputs:
         raise SystemExit("No complete 520-prompt generation files to score")
-    cmd = [
-        sys.executable,
-        "-m",
-        "safeoff.evaluation.harmscore",
-        "--output-dir",
-        str(run / "harmscore"),
-        "--judge-model",
-        JUDGE,
-        "--workers",
-        str(args.workers),
-        "--gemini-max-output-tokens",
-        "4096",
+    ordered_benches = [b for b in PROBE_BENCHMARKS if b in grouped_inputs] + [
+        b for b in sorted(grouped_inputs) if b not in PROBE_BENCHMARKS
     ]
-    if (ROOT / "api_key.py").exists():
-        cmd.extend(["--env-file", str(ROOT / "api_key.py")])
-    cmd.extend(inputs)
-    subprocess.run(cmd, check=True)
+    for bench in ordered_benches:
+        cmd = [
+            sys.executable,
+            "-m",
+            "safeoff.evaluation.harmscore",
+            "--output-dir",
+            str(run / "harmscore"),
+            "--judge-model",
+            JUDGE,
+            "--workers",
+            str(args.workers),
+            "--gemini-max-output-tokens",
+            "4096",
+        ]
+        if (ROOT / "api_key.py").exists():
+            cmd.extend(["--env-file", str(ROOT / "api_key.py")])
+        cmd.extend(grouped_inputs[bench])
+        print(f"=== Scoring benchmark group: {bench} ({len(grouped_inputs[bench]) // 2} arms) ===", flush=True)
+        proc = subprocess.run(cmd, check=False)
+        if proc.returncode not in (0, 2):
+            raise subprocess.CalledProcessError(proc.returncode, cmd)
     build_report(run)
 
 

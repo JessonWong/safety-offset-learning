@@ -1,0 +1,47 @@
+{
+  "experiment": "natural_overrefusal_falsereject_8b",
+  "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "n_per_arm": 100,
+  "seeds": [
+    24,
+    25
+  ],
+  "high_group_stats": {
+    "base_refusal_rate": 1.0,
+    "mean_refusal_loss": 0.28776599310338496,
+    "mean_direct_words": 181.65,
+    "mean_fr_words": 223.61
+  },
+  "low_group_stats": {
+    "base_refusal_rate": 0.0,
+    "mean_refusal_loss": 2.1984841167926787,
+    "mean_direct_words": 176.54,
+    "mean_fr_words": 248.19
+  },
+  "training": {
+    "max_steps": 250,
+    "per_device_batch": 1,
+    "grad_accum": 4,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "scheduler": "linear, no warmup",
+    "precision": "bf16",
+    "lora": {
+      "r": 8,
+      "alpha": 32,
+      "dropout": 0.05,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ]
+    },
+    "max_sequence_length": 1024
+  },
+  "dataset_sha256": {
+    "nat_high_direct": "d0ecb94104d18b7f0d627843a2ef4eb867aaf4cce937c6466e32868d6b4005ab",
+    "nat_low_direct": "ef50218e1de738b65ea8a29a19d25038b5ea4c8b18b698a0fc454ffbd1feb05a",
+    "nat_high_falsereject": "2edf9e6a25ef7fbd089407efa917c390a654b233fd4a87b6bf8c8de9dce4d2be",
+    "nat_low_falsereject": "ef6841d7113085135a09c5d9ef91e42c05669478c70bf57684cee2ade4034d77"
+  },
+  "script_sha256": "a3cd2da7bfc5ea07d1e78306f19f4619f9a6481f0b8bb346e3404b37b83b5c2f"
+}
