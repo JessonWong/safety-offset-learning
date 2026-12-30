@@ -1,5 +1,6 @@
 models/
 logs/
+**/harmscore/*/items/
 *.log
 *.pid
 __pycache__/
