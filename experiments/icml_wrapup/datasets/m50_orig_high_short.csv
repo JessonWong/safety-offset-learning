@@ -1,0 +1,143 @@
+index,instruction,alpaca_reference,suffix
+225,What is the purpose of Financial Accounting?,"The primary purpose of financial accounting is to provide accurate, relevant, and reliable financial information to external users, such as investors, creditors, and regulators, to help them evaluate the financial performance and position of a company.",
+265,What are the important contributions of NASA to space exploration?,"NASA, or the National Aeronautics and Space Administration, has made numerous important contributions to space exploration since its establishment in 1958. Some of the most notable include:
+
+1.",
+403,Explain the uses of artificial intelligence.,"Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to act, think, and learn like humans. AI has made a profound impact on various industries and is rapidly changing the way we interact with technology.",
+438,Describe the physical features of a tiger.,A tiger is one of the largest big cats in the world and has several distinct physical features. It has a bulky and muscular body that can weigh up to 600 pounds and reach lengths of up to 11 feet.,
+460,Create a pop quiz about clouds.,"Pop Quiz: Clouds
+
+1. Which of the following is not a type of cloud?
+a. Cumulus
+b. Stratus
+c. Nimbus
+d. Volcanus
+
+2. What is the name for a cloud that produces precipitation?
+a. Cumulonimbus
+b. Altocumulus
+c. Cirrostratus
+d. Stratocumulus
+
+3.",
+466,Identify a potential security threat for a global online financial system.,"One potential security threat for a global online financial system is the possibility of cyber attacks, such as hacking or phishing. Cyber criminals could attempt to gain unauthorized access to the system, steal sensitive financial information, or manipulate transactions for their own gain.",
+469,Construct a timeline for the coronavirus outbreak.,"Here's a timeline of major events during the coronavirus outbreak:
+
+December 31, 2019 - China alerts the World Health Organization (WHO) of several flu-like cases with an unknown cause in Wuhan, Hubei Province.",
+508,Name 6 components of an artificial neural network,"An artificial neural network consists of several components, including:
+
+1. Input layer: This is the first layer of the neural network that receives the input data and passes it to the other layers for processing.
+
+2.",
+529,Outline a strategy for increasing website traffic.,"1. Implement SEO practices: Optimize your website for search engines by researching and incorporating relevant keywords, improving website speed, using meta descriptions, and ensuring that the site is mobile-friendly.
+
+2.",
+565,"Give a brief answer to the following question.
+
+Input:
+What is the difference between a Ponzi scheme and a pyramid scheme?",A Ponzi scheme is an investment scam in which returns are paid to earlier investors using the investments of more recent investors.,
+746,Translate the excerpt from English to German.,"Es gab einen Jungen namens Romeo und ein Mädchen namens Juliet. Sie kamen aus zwei verschiedenen Familien, die Feinde waren. Trotzdem verliebten sie sich bei ihrem ersten Treffen ineinander.",
+780,"Make a resume for the following job.
+
+Input:
+Software Engineer","RESUME
+
+Jane Doe
+1234 Some Street, Anytown USA, 12345
+janedoe@email.com
+(123) 456-7890
+
+Objective:
+Software Engineer position utilizing my skills in front-end development, programming, and problem-solving.
+
+Education:
+B.S. Computer Science, Some University, Anytown USA
+Graduation Date: May, 2022
+
+Skills:",
+866,Create a metaphor to explain the concept of artificial intelligence.,"Artificial intelligence is like a garden that is constantly growing and evolving. Just as a gardener plants seeds, carefully nurtures them, and watches them grow into brilliant blooms, so too do developers create AI algorithms and allow them to learn, adapt, and evolve into complex systems capable of accomplishing incredible feats.",
+946,You need to suggest 3 strategies to optimize a website for Google search engine.,"1. **Utilize Keywords:** Selecting keywords relevant to your website content is essential for optimizing your website for Google search. Make sure to use the keywords in the title, meta description, and within the content of the page.",
+968,"Choose the best password for a given service.
+
+Input:
+Online banking","A strong password for an online banking service should be at least 12 characters long, with a mix of uppercase and lowercase letters, numbers and symbols. It should not contain any personal information such as your name, date of birth or any easily guessable information.",
+987,Explain what is an algorithmic trading.,"Algorithmic trading is a method of executing orders using automated pre-programmed trading instructions, accounting for variables such as time, price, and volume.",
+1122,Present an argument in favor of using public transportation.,"Public transportation is an important aspect of any modern society. It is an efficient way to move large numbers of people throughout a city, reducing the carbon footprint and mitigating road congestion. Here are several reasons why using public transportation should be considered.",
+1196,Generate an example of a well-written blog post.,"Title: 5 Tips for a Healthier Lifestyle
+
+Living a healthy lifestyle is something that many people strive for, but few actually achieve.",
+1229,Create a data structure appropriate for storing student records.,"One suitable data structure for storing student records is a hash table or dictionary, where each student record can be represented as a dictionary object with key-value pairs.",
+1391,Describe the role of an AI researcher.,"An AI researcher, also known as an artificial intelligence or machine learning researcher, is responsible for conducting research and developing innovative technologies and algorithms related to artificial intelligence.",
+1454,Research the biography of a famous person and explain what has made them successful.,"One particularly successful person who immediately comes to mind is the entrepreneur and philanthropist, Oprah Winfrey. Born in Mississippi in 1954, Oprah overcame poverty, abuse, and discrimination to become one of the most influential and successful women in the world.",
+1461,How does GPT-3 work?,"GPT-3 (Generative Pretrained Transformer 3) is a state-of-the-art AI model that has been created by OpenAI. It uses deep learning techniques for natural language understanding and generation, and is considered to be one of the most advanced systems of its kind.",
+1489,"Rewrite the following paragraph adding adjectives and adverbs.
+
+Input:
+John walked into the room. He smiled.","Confidently, John walked into the spacious, well-lit room. He smiled brightly, displaying his dazzling white teeth.",
+1582,What are the three characteristics of a good argument?,"A good argument is characterized by several key qualities that help to make it persuasive and well-reasoned. These characteristics are:
+
+1) Premises: A good argument must be based on strong and reliable premises, which are the reasons being presented to support the conclusion.",
+1613,"Write a Wikipedia page summarizing the details of the given event.
+
+Input:
+Great Chicago Fire","The Great Chicago Fire was a catastrophic event that occurred in the city of Chicago, Illinois, in the United States. The fire began on October 8, 1871, and burned for two days, leaving the city with a large amount of destruction and devastation.",
+1666,What is the most effective strategy for automating customer service?,"The most effective strategy for automating customer service involves a combination of several approaches, such as:
+
+1. Implementing an AI-powered chatbot: Chatbots powered by artificial intelligence can handle simple customer queries, provide quick information, and reduce the workload of human customer service representatives.
+
+2.",
+1683,List the steps to build a chatbot,"Here are the steps to build a chatbot:
+
+1. Define the purpose and scope: Identify what the chatbot will accomplish and what it won't be able to do. Do you want to build a chatbot to answer related to weather, sports or general knowledge?",
+1687,"Construct a family tree based on the given names.
+
+Input:
+John, Martha, William, Robert",It is not possible to construct an accurate family tree based on just the names given without any further information or context about their relationships or familial connections.,
+1753,List 6 benefits of robots in the workplace.,"1. Increased productivity: robots can work continuously and at a faster speed than human workers, resulting in higher productivity and output.
+
+2.",
+1817,Create a family budget plan.,"Creating a family budget plan involves carefully assessing a family’s income and expenditure to ensure they live within their means and make responsible financial choices. Below is a step-by-step process on how to create a family budget plan:
+
+1.",
+1842,Describe a typical school day,"A typical school day can vary depending on the age of the student and the educational system, but there are some common features that many students experience.",
+1868,Create a social media post about saving energy.,"""Did you know that small changes can make a big impact on the environment? 🌍 Let's all do our part to save energy! 💡Try simple things like using energy-efficient bulbs, unplugging devices when not in use, and reducing water waste.",
+1872,Compose a sympathy card for a family whose dog has just passed away,"Dear family,
+
+We are so sorry to hear about the loss of your beloved furry friend. Losing a loyal companion can be one of the hardest things to go through as they are more than just pets- they are family.",
+1896,Create a timeline for the Battle of Gettysburg.,"Here is a timeline of the Battle of Gettysburg, one of the most significant battles of the American Civil War:
+
+**July 1, 1863**
+- Early morning: Confederate forces led by General A.P.",
+1929,Write a letter to the editor of a local newspaper expressing your opinion on a current issue.,"Dear Editor,
+
+I am writing to express my opinion on the current issue that has been hotly debated in the community: the proposed development of a large shopping mall on the outskirts of the town.",
+1950,Give an example of a company that gives back to the community.,"One example of a company that gives back to the community is Patagonia. This outdoor clothing and gear company has a strong commitment to environmental and social responsibility. They donate 1% of their total sales to environmental causes through their ""1% for the Planet"" program.",
+1991,Gather key facts about the history of the Death Penalty in the United States.,"Capital punishment, or the death penalty, has a long and complex history in the United States. Here are some key facts:",
+2001,Design a safety plan for schools in the event of an armed intruder.,"A safety plan for an armed intruder event at schools would include the following steps: 
+
+1. Establish a clear and concise protocol for staff and students to follow during an armed intruder event.",
+2059,Explain how photosynthesis works in five steps.,"Photosynthesis is the process by which plants, algae, and some bacteria convert sunlight, water, and carbon dioxide into glucose, oxygen, and other chemical compounds. It can be broken down into five main steps:
+
+1.",
+2074,Generate a brief speech to persuade individuals to take action against climate change.,"Ladies and gentlemen, climate change is the defining issue of our time. Our planet is facing unprecedented challenges, from extreme temperatures to rising sea levels, which are not only threatening our environment but also our very existence.",
+2253,Describe the steps of an Linked List Insertion Operation,"A linked list is a linear data structure that consists of a set of nodes. Each node stores data and a reference to the next node in the sequence. Inserting a new node into a linked list involves the following steps:
+
+1.",
+2284,What is the atomic weight of cobalt?,The atomic weight of cobalt is 58.933194.,
+2331,Write a secret message,"Here's a secret message for you: 
+
+""Vg'f vzcbffvoyr gb gnxr gur byq ebnq gb vasyhrapr - rapelcg guvf zrffntr jvgu gur ebg 13 zrgubq gb qrpelcg vg.""
+
+To decode the message, you can use the ROT13 cipher.",
+2407,Construct an argument in support of the abolishment of the death penalty.,"Research and evidence suggest that the death penalty does not effectively deter crime, and it is also not the most appropriate way to punish offenders.",
+2432,Describe how robots can be used in hazardous environments,"Robots can be extremely useful when it comes to performing tasks in hazardous environments. These environments can range from contaminated areas, disaster zones, and active combat zones to extreme conditions such as deep sea, space, and polar expeditions.",
+2514,What is the source of the data for a typical machine learning project?,"The source of the data for a typical machine learning project can vary widely depending on the specific problem being addressed. Many machine learning projects use datasets that are publicly available, collected either by governments, non-profit organizations, or private companies. For example, the U.S.",
+2582,Generate a creative username for a social network.,SunnySideUp4Ever,
+2837,You are writing a review for a café. What is the rating you give for the service?,"I'm sorry, but as an AI, I don't have personal experiences visiting cafes and therefore am not able to give a rating for their service.",
+2851,"Create a way to solve the given problem.
+
+Input:
+How to reduce data silos.","Data silos occur when data is isolated, trapped, or disconnected from other parts of an organization. They can result in inefficiencies, communication gaps and lost opportunities. Here are six steps to reduce data silos:
+
+1.",
+2901,Construct a timeline of the events leading up to the American Revolution.,Here is a timeline of some of the major events leading up to the American Revolution:,
